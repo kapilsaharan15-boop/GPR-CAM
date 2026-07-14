@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/pref_cat_watermark">
+
+        <EditTextPreference
+            android:key="pref_custom_text"
+            android:title="@string/pref_custom_text_title"
+            android:summary="@string/pref_custom_text_summary"
+            android:defaultValue="" />
+
+        <ListPreference
+            android:key="pref_watermark_position"
+            android:title="@string/pref_watermark_position_title"
+            android:entries="@array/watermark_position_entries"
+            android:entryValues="@array/watermark_position_values"
+            android:defaultValue="BOTTOM_LEFT"
+            app:useSimpleSummaryProvider="true" />
+
+        <SeekBarPreference
+            android:key="pref_font_size"
+            android:title="@string/pref_font_size_title"
+            android:defaultValue="14"
+            android:max="28"
+            app:min="8"
+            app:showSeekBarValue="true" />
+
+        <ListPreference
+            android:key="pref_watermark_color"
+            android:title="@string/pref_watermark_color_title"
+            android:entries="@array/watermark_color_entries"
+            android:entryValues="@array/watermark_color_values"
+            android:defaultValue="WHITE"
+            app:useSimpleSummaryProvider="true" />
+
+        <Preference
+            android:key="pref_logo_picker"
+            android:title="@string/pref_logo_title"
+            android:summary="@string/pref_logo_summary" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_cat_format">
+
+        <ListPreference
+            android:key="pref_date_format"
+            android:title="@string/pref_date_format_title"
+            android:entries="@array/date_format_entries"
+            android:entryValues="@array/date_format_values"
+            android:defaultValue="dd MMM yyyy"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            android:key="pref_time_format"
+            android:title="@string/pref_time_format_title"
+            android:entries="@array/time_format_entries"
+            android:entryValues="@array/time_format_values"
+            android:defaultValue="24H"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            android:key="pref_coordinate_format"
+            android:title="@string/pref_coordinate_format_title"
+            android:entries="@array/coordinate_format_entries"
+            android:entryValues="@array/coordinate_format_values"
+            android:defaultValue="DECIMAL"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_cat_camera">
+
+        <ListPreference
+            android:key="pref_photo_quality"
+            android:title="@string/pref_photo_quality_title"
+            android:entries="@array/photo_quality_entries"
+            android:entryValues="@array/photo_quality_values"
+            android:defaultValue="MAX_QUALITY"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            android:key="pref_image_resolution"
+            android:title="@string/pref_image_resolution_title"
+            android:entries="@array/image_resolution_entries"
+            android:entryValues="@array/image_resolution_values"
+            android:defaultValue="HIGH"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_cat_gps">
+
+        <SeekBarPreference
+            android:key="pref_gps_accuracy_threshold"
+            android:title="@string/pref_gps_threshold_title"
+            android:summary="@string/pref_gps_threshold_summary"
+            android:defaultValue="10"
+            android:max="50"
+            app:min="3"
+            app:showSeekBarValue="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_cat_storage">
+        <Preference
+            android:key="pref_save_location"
+            android:title="@string/pref_save_location_title"
+            android:summary="@string/pref_save_location_summary"
+            android:selectable="false" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
